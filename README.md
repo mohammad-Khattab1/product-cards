@@ -1,6 +1,6 @@
-# My Small Shop — TP 3
+# Course Registration — TP 4
 
-A React shop page built for the TP3 practical lab. It displays three reusable product cards with props, per-card quantity state, conditional rendering, and a calculated total.
+A React course registration app built for the TP4 practical lab. It validates course information and passes it to a confirmation page using React Router navigation state.
 
 ## Run locally
 
@@ -10,3 +10,8 @@ A React shop page built for the TP3 practical lab. It displays three reusable pr
 4. Run `npm run dev` and open the local URL shown in the terminal.
 
 To create a production build, run `npm run build`.
+
+## Routes
+
+- `/` — enter course name, teacher name, and number of credits.
+- `/course-details` — view the submitted course information.

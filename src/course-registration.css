@@ -1,0 +1,206 @@
+.registration-page {
+  width: min(100% - 32px, 560px);
+  margin: 0 auto;
+  padding: 72px 0 88px;
+}
+
+.registration-header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.registration-eyebrow {
+  margin: 0 0 10px;
+  color: #5b5bd6;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.registration-header h1,
+.confirmation-card h1 {
+  margin: 0;
+  color: #202438;
+  font-size: clamp(2rem, 6vw, 2.7rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.registration-intro {
+  margin: 14px 0 0;
+  color: #777d90;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.course-form,
+.confirmation-card {
+  padding: 30px;
+  border: 1px solid #e9eaf0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgb(28 35 58 / 6%);
+}
+
+.course-form {
+  display: grid;
+  gap: 21px;
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+}
+
+.form-field label {
+  color: #30354a;
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.course-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 13px;
+  border: 1px solid #dfe1ea;
+  border-radius: 10px;
+  outline: none;
+  color: #202438;
+  background: #fff;
+  font: inherit;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.course-input::placeholder {
+  color: #a0a4b3;
+}
+
+.course-input:focus {
+  border-color: #6969df;
+  box-shadow: 0 0 0 3px rgb(91 91 214 / 13%);
+}
+
+.form-field--invalid .course-input,
+.form-field--invalid .course-input:focus {
+  border-color: #d43e4b;
+  box-shadow: 0 0 0 3px rgb(212 62 75 / 10%);
+}
+
+.field-error {
+  margin: 0;
+  color: #b42332;
+  font-size: 0.85rem;
+}
+
+.form-submit {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 3px;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #5b5bd6;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.form-submit:hover {
+  transform: translateY(-1px);
+  background: #4848bd;
+}
+
+.form-submit:focus-visible {
+  outline: 3px solid #a9a9fa;
+  outline-offset: 3px;
+}
+
+.registration-page--details {
+  width: min(100% - 32px, 640px);
+  padding-top: 96px;
+}
+
+.confirmation-card {
+  text-align: center;
+}
+
+.confirmation-icon {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 20px;
+  place-items: center;
+  border-radius: 50%;
+  color: #176343;
+  background: #e4f6ed;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.confirmation-card h1 {
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+}
+
+.course-summary {
+  margin: 30px 0 24px;
+  padding: 0;
+  border: 1px solid #e9eaf0;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.course-summary__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 18px;
+}
+
+.course-summary__row + .course-summary__row {
+  border-top: 1px solid #eceef3;
+}
+
+.course-summary dt {
+  color: #777d90;
+}
+
+.course-summary dd {
+  margin: 0;
+  color: #202438;
+  font-weight: 650;
+  text-align: right;
+}
+
+.confirmation-card > .form-submit {
+  margin-top: 4px;
+}
+
+@media (max-width: 520px) {
+  .registration-page {
+    padding-top: 48px;
+  }
+
+  .course-form,
+  .confirmation-card {
+    padding: 22px;
+  }
+
+  .course-summary__row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .course-summary dd {
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .course-input,
+  .form-submit {
+    transition: none;
+  }
+}
