@@ -1,6 +1,6 @@
-# Product Cards — TP 1
+# My Small Shop — TP 3
 
-A small React app that displays three products using one reusable `ProductCard` component. Product details are passed as props, and the Add to Cart button is disabled when an item is out of stock.
+A React shop page built for the TP3 practical lab. It displays three reusable product cards with props, per-card quantity state, conditional rendering, and a calculated total.
 
 ## Run locally
 
@@ -10,17 +10,3 @@ A small React app that displays three products using one reusable `ProductCard` 
 4. Run `npm run dev` and open the local URL shown in the terminal.
 
 To create a production build, run `npm run build`.
-
-## GitHub
-
-This folder is already initialized as a local Git repository. Create a new empty repository on GitHub, then run these commands from this folder (replace the URL with your repository URL):
-
-```bash
-git add .
-git commit -m "Complete React product cards TP"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Product photos are loaded from Unsplash, so an internet connection is needed to display them.

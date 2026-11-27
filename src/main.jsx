@@ -6,27 +6,21 @@ import './styles.css';
 const products = [
   {
     name: 'Wireless Headphones',
-    category: 'Electronics',
-    price: 45,
-    image:
-      'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85',
-    inStock: true,
+    description: 'Comfortable headphones for everyday use',
+    price: 25,
+    isAvailable: true,
   },
   {
-    name: 'Running Shoes',
-    category: 'Sports',
-    price: 80,
-    image:
-      'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85',
-    inStock: false,
+    name: 'Keyboard',
+    description: 'A compact keyboard for your desk',
+    price: 40,
+    isAvailable: true,
   },
   {
-    name: 'Travel Backpack',
-    category: 'Accessories',
-    price: 35,
-    image:
-      'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85',
-    inStock: true,
+    name: 'Mouse',
+    description: 'A wireless mouse for easy navigation',
+    price: 15,
+    isAvailable: false,
   },
 ];
 
@@ -34,10 +28,10 @@ function Main() {
   return (
     <main className="page-shell">
       <header className="page-header">
-        <p className="page-header__eyebrow">A few things you might like</p>
-        <h1>Our Products</h1>
+        <p className="page-header__eyebrow">My Small Shop</p>
+        <h1>Welcome to My Small Shop</h1>
         <p className="page-header__description">
-          Browse our selection and find your next favorite.
+          Choose a product and update its quantity.
         </p>
       </header>
 
